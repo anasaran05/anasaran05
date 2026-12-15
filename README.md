@@ -7,18 +7,18 @@
 <a href="mailto:anasaran05@gmail.com"><code>Email</code></a>
 </p>
 
-Pharmacist (PharmD) turned self-taught engineer, building healthcare and business software.
+## ℞ Prescriptions shipped
 
-## Projects
+**01 · [ZanePROED Academy](https://academy.zaneproed.com)**<br>Health science LMS, 1,200+ learners, organic growth
 
-| Project | What it is |
-| --- | --- |
-| [ZanePROED Academy](https://academy.zaneproed.com) | Health science LMS, 1,200+ learners, organic growth |
-| [Alphatic Labs](https://alphaticlabs.com) | Clinical transcription SaaS that drafts case sheets for doctor review |
-| [MindBlowingJobs](https://mindblowingjobs.com) | Automated healthcare job board |
-| [BroTin Box](https://brotinbox.com) | Meal booking, payments and WhatsApp automation, live in 15 days |
-| [mac-android-transfer](https://github.com/anasaran05/mac-android-transfer) | Mac ↔ Android file transfer |
+**02 · [Alphatic Labs](https://alphaticlabs.com)**<br>Clinical transcription SaaS that drafts case sheets for doctor review
 
-## Also
+**03 · [MindBlowingJobs](https://mindblowingjobs.com)**<br>Automated healthcare job board
 
-SEO/AEO · analytics · email automation · client work as **Atom SE**
+**04 · [BroTin Box](https://brotinbox.com)**<br>Meal booking, payments and WhatsApp automation, live in 15 days
+
+**05 · [mac-android-transfer](https://github.com/anasaran05/mac-android-transfer)**<br>Mac ↔ Android file transfer
+
+## Also on the chart
+
+`SEO/AEO` `Analytics` `Email automation` `Client work as Atom SE`
