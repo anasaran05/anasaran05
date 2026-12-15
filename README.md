@@ -16,4 +16,6 @@ Co-Founder & CTO at [ZanePROED](https://zaneproed.com) and [Alphatic Labs](https
 
 ## Contributions
 
+<img src="contributions.png" width="100%" alt="My contributions over the last year as porcelain tiles">
+
 <img src="https://streak-stats.demolab.com?user=anasaran05&theme=transparent&hide_border=true" width="100%" alt="Contribution total and streaks">
