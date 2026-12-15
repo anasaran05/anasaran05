@@ -17,5 +17,3 @@ Co-Founder & CTO at [ZanePROED](https://zaneproed.com) and [Alphatic Labs](https
 ## Contributions
 
 <img src="https://streak-stats.demolab.com?user=anasaran05&theme=transparent&hide_border=true" width="100%" alt="Contribution total and streaks">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anasaran05&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution activity graph">
