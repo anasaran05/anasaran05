@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="400" rx="16" fill="#f4faf8"/>
+<rect width="14" height="400" fill="#0f766e"/>
+<text x="52" y="52" font-size="15" fill="#5f7775" letter-spacing="4">CASE SHEET</text>
+<text x="1148" y="52" font-size="15" fill="#5f7775" text-anchor="end">ID: anasaran05</text>
+<path d="M52 70H1148" stroke="#0f766e" opacity=".35"/>
+<text x="52" y="138" font-size="56" fill="#10302e" font-weight="700">Mohammed Anas</text>
+<text x="52" y="176" font-size="20" fill="#5f7775">Co-Founder &amp; CTO · PharmD · Coimbatore, India</text>
+<text x="52" y="236" font-size="14" fill="#0f766e" letter-spacing="3">DIAGNOSIS</text>
+<text x="52" y="266" font-size="22" fill="#10302e">Pharmacist turned self-taught engineer</text>
+<text x="700" y="128" font-size="64" fill="#0f766e" font-family="Georgia,serif">℞</text>
+<text x="700" y="176" font-size="20" fill="#10302e">1.  ZanePROED: health science learning</text>
+<text x="700" y="210" font-size="20" fill="#10302e">2.  Alphatic Labs: clinical transcription</text>
+<text x="700" y="244" font-size="20" fill="#10302e">3.  Automation and WhatsApp integrations</text>
+<text x="700" y="278" font-size="20" fill="#10302e">4.  SEO, AEO and analytics</text>
+<path d="M52 345H380l14-18 14 30 16-62 18 76 14-38 12 12H760l14-18 14 30 16-62 18 76 14-38 12 12H1148" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+</svg>
