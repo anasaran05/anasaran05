@@ -1,24 +1,21 @@
-<img src="./banner.svg" width="100%" alt="Anas: pharmacist turned engineer, CTO at ZanePROED and Alphatic Labs">
+# Mohammed Anas
 
-<p align="center">
-<a href="https://zaneproed.com"><code>ZanePROED</code></a> ·
-<a href="https://alphaticlabs.com"><code>Alphatic Labs</code></a> ·
-<a href="https://www.linkedin.com/in/dr-mohammed-anas/"><code>LinkedIn</code></a> ·
-<a href="mailto:anasaran05@gmail.com"><code>Email</code></a>
-</p>
+Co-Founder & CTO at [ZanePROED](https://zaneproed.com) and [Alphatic Labs](https://alphaticlabs.com). Pharmacist (PharmD) turned self-taught engineer.
 
-## ℞ Prescriptions shipped
+[LinkedIn](https://www.linkedin.com/in/dr-mohammed-anas/) · [Email](mailto:anasaran05@gmail.com)
 
-**01 · [ZanePROED Academy](https://academy.zaneproed.com)**<br>Health science LMS, 1,200+ learners, organic growth
+## Projects
 
-**02 · [Alphatic Labs](https://alphaticlabs.com)**<br>Clinical transcription SaaS that drafts case sheets for doctor review
+| Project | What it is |
+| --- | --- |
+| [ZanePROED Academy](https://academy.zaneproed.com) | Health science LMS, 1,200+ learners, organic growth |
+| [Alphatic Labs](https://alphaticlabs.com) | Clinical transcription SaaS that drafts case sheets for doctor review |
+| [MindBlowingJobs](https://mindblowingjobs.com) | Automated healthcare job board |
+| [BroTin Box](https://brotinbox.com) | Meal booking, payments and WhatsApp automation, live in 15 days |
+| [mac-android-transfer](https://github.com/anasaran05/mac-android-transfer) | Mac ↔ Android file transfer |
 
-**03 · [MindBlowingJobs](https://mindblowingjobs.com)**<br>Automated healthcare job board
+## Contributions
 
-**04 · [BroTin Box](https://brotinbox.com)**<br>Meal booking, payments and WhatsApp automation, live in 15 days
+<img src="https://streak-stats.demolab.com?user=anasaran05&theme=transparent&hide_border=true" width="100%" alt="Contribution total and streaks">
 
-**05 · [mac-android-transfer](https://github.com/anasaran05/mac-android-transfer)**<br>Mac ↔ Android file transfer
-
-## Also on the chart
-
-`SEO/AEO` `Analytics` `Email automation` `Client work as Atom SE`
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anasaran05&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution activity graph">
